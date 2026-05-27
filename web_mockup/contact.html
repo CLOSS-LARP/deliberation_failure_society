@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プロジェクトに加わる・お問い合わせ - 熟議不能社会</title>
+  <meta name="description" content="社会シミュレーションLARP「熟議不能社会」の共同開発プロジェクトへの参画、ご意見、意見交換のご相談はこちらから。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">熟議不能社会<span>共同開発プロジェクト</span></a>
+      <button class="nav-toggle" aria-label="メニューを開閉する">☰</button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">ホーム</a>
+        <a href="system.html" class="nav-link">システム</a>
+        <a href="roles.html" class="nav-link">登場人物（ロール）</a>
+        <a href="documents.html" class="nav-link">資料</a>
+        <a href="contact.html" class="nav-link active">共創に加わる・問合せ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section-container" style="padding-top: 140px; padding-bottom: 2rem;">
+    <div class="section-header reveal">
+      <span class="section-tag">Co-creation & Contact</span>
+      <h1 class="section-title">対話の輪に、あなたの視点を</h1>
+      <p>
+        私たちは、この企画を多様な人々の知恵を集めて作り上げたいと考えています。
+        「こんな視点が抜けているのではないか」というご指摘、プレプレイ（テストプレイ）への参加希望、教育や公共機関での試験的導入のご相談、または単に意見を交わしたいといったご連絡まで、あらゆるお声を歓迎します。
+      </p>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <section style="padding-top: 1rem; padding-bottom: 6rem;">
+    <div class="section-container">
+      <div class="contact-container reveal">
+        <!-- Secure, keyless local-processing form mockup -->
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label id="label-name" for="form-name">お名前 <span style="color: var(--color-secondary);">*</span></label>
+            <input type="text" id="form-name" class="form-control" placeholder="山田 太郎" required aria-required="true">
+          </div>
+          
+          <div class="form-group">
+            <label id="label-email" for="form-email">メールアドレス <span style="color: var(--color-secondary);">*</span></label>
+            <input type="email" id="form-email" class="form-control" placeholder="yamada@example.com" required aria-required="true">
+          </div>
+
+          <div class="form-group">
+            <label id="label-org" for="form-org">ご所属・ご活動分野（任意）</label>
+            <input type="text" id="form-org" class="form-control" placeholder="〇〇高校、〇〇図書館、市民団体、ファシリテーター など">
+          </div>
+
+          <div class="form-group">
+            <label id="label-message" for="form-message">メッセージ・ご意見・参加希望内容 <span style="color: var(--color-secondary);">*</span></label>
+            <textarea id="form-message" class="form-control" placeholder="共創への関わり方、見落とされていると感じる視点、共同開催のご提案などを自由にご記入ください。" required aria-required="true"></textarea>
+          </div>
+
+          <div style="text-align: center; margin-top: 2rem;">
+            <button type="submit" class="btn btn-primary" id="submit-btn" style="width: 100%; max-width: 250px;">メッセージを送信する</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Modal -->
+  <div class="modal" id="success-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <div class="modal-icon">✓</div>
+      <h3>ご送信ありがとうございました</h3>
+      <p style="font-size: 0.95rem; text-align: left; line-height: 1.8; color: var(--text-muted);">
+        <span id="modal-user-name" style="font-weight: 600; color: var(--color-primary);"></span> 様、プロジェクトへの関心とメッセージをお寄せいただき、心より感謝いたします。<br><br>
+        ※これはモックアップフォームの動作デモです。このメッセージは外部のサーバー等には送信されていません。本番運用の際は、セキュリティを維持したままお問い合わせ受付サービス等と連結することが可能です。
+      </p>
+      <button class="btn btn-primary" id="modal-close" style="padding: 0.5rem 2rem;">閉じる</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <a href="index.html" class="logo">熟議不能社会</a>
+      <ul class="footer-links">
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="system.html">システム</a></li>
+        <li><a href="roles.html">登場人物</a></li>
+        <li><a href="documents.html">資料</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <p class="copyright">© CLOSS</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

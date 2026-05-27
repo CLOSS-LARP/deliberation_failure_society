@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>設計と進行プロセス - 熟議不能社会</title>
+  <meta name="description" content="「熟議不能社会」のシミュレーションシステム。変動する8つの社会指標と、対立・崩壊から構造的理解へと至るタイムテーブルの設計思想について解説します。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">熟議不能社会<span>共同開発プロジェクト</span></a>
+      <button class="nav-toggle" aria-label="メニューを開閉する">☰</button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">ホーム</a>
+        <a href="system.html" class="nav-link active">システム</a>
+        <a href="roles.html" class="nav-link">登場人物（ロール）</a>
+        <a href="documents.html" class="nav-link">資料</a>
+        <a href="contact.html" class="nav-link">共創に加わる・問合せ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section-container" style="padding-top: 140px; padding-bottom: 2rem;">
+    <div class="section-header reveal">
+      <span class="section-tag">System Design</span>
+      <h1 class="section-title">対話の構造をモデル化する仕組み</h1>
+      <p>
+        私たちは、議論の破綻が一部の人々の悪意によるものではなく、「システム（情報環境や役割）がもたらす構造的な力学」によるものであると考え、それを体験できるルールと進行プロセスを設計しています。
+      </p>
+    </div>
+  </section>
+
+  <!-- Metrics Section -->
+  <section style="padding-top: 2rem; padding-bottom: 4rem;">
+    <div class="section-container">
+      <h2 class="section-title" style="font-size: 1.6rem; margin-bottom: 2rem; text-align: center;">葛藤と変化を示す 8つの社会指標 (初期値: 5)</h2>
+      <p style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto; font-size: 0.95rem; line-height: 1.8;">
+        アクターの言動や情報環境（メディアの見出し、SNS発信、AI導入状況）に応じて、社会全体のバランスを示す以下の指標がリアルタイムに変動します。<br>
+        <span style="color: var(--color-secondary); font-weight: 500;">※指標の更新は独立した時間フェーズを設けず、ゲーム進行中の発言、見出し、イベント発生時にGMが随時反映します。勝敗の競い合いではなく、体験後の振り返り（デブリーフ）を補助する指標として機能します。</span>
+      </p>
+      
+      <div class="metrics-grid">
+        <!-- Metric 1 -->
+        <div class="metric-card reveal">
+          <div class="metric-header">
+            <h4>熟議度</h4>
+            <span class="metric-value">5 / 10</span>
+          </div>
+          <div class="metric-bar">
+            <div class="metric-fill primary" style="width: 50%;"></div>
+          </div>
+          <p>対話の質と合理的な議論の可能性。論点の整理や多層的な情報提供により向上します。</p>
+        </div>
+        
+        <!-- Metric 2 -->
+        <div class="metric-card reveal">
+          <div class="metric-header">
+            <h4>分断度</h4>
+            <span class="metric-value">5 / 10</span>
+          </div>
+          <div class="metric-bar">
+            <div class="metric-fill secondary" style="width: 50%;"></div>
+          </div>
+          <p>社会の二極化レベル。言葉の切り取りや、SNSでの感情を煽る発信で上昇します。</p>
+        </div>
+        
+        <!-- Metric 3 -->
+        <div class="metric-card reveal">
+          <div class="metric-header">
+            <h4>社会不安</h4>
+            <span class="metric-value">5 / 10</span>
+          </div>
+          <div class="metric-bar">
+            <div class="metric-fill secondary" style="width: 50%;"></div>
+          </div>
+          <p>有事の不安感や情報への猜疑心。未曾有の災害やフェイクニュースの流布で高まります。</p>
+        </div>
+        
+        <!-- Metric 4 -->
+        <div class="metric-card reveal">
+          <div class="metric-header">
+            <h4>政治信頼</h4>
+            <span class="metric-value">5 / 10</span>
+          </div>
+          <div class="metric-bar">
+            <div class="metric-fill primary" style="width: 50%;"></div>
+          </div>
+          <p>合意プロセスと決定に対する市民の信頼。不透明な政治的妥協や感情的な対立で低下します。</p>
+        </div>
+        
+        <!-- Metric 5 -->
+        <div class="metric-card reveal">
+          <div class="metric-header">
+            <h4>国家機能</h4>
+            <span class="metric-value">5 / 10</span>
+          </div>
+          <div class="metric-bar">
+            <div class="metric-fill accent" style="width: 50%;"></div>
+          </div>
+          <p>危機時における行政の執行力と意思決定スピード。緊急時規定の整備によって上昇します。</p>
+        </div>
+        
+        <!-- Metric 6 -->
+        <div class="metric-card reveal">
+          <div class="metric-header">
+            <h4>人権保障</h4>
+            <span class="metric-value">5 / 10</span>
+          </div>
+          <div class="metric-bar">
+            <div class="metric-fill accent" style="width: 50%;"></div>
+          </div>
+          <p>個人の権利と思想良心、表現の自由の担保。国家規制や過度なAI認識誘導で低下します。</p>
+        </div>
+        
+        <!-- Metric 7 -->
+        <div class="metric-card reveal">
+          <div class="metric-header">
+            <h4>メディア信頼</h4>
+            <span class="metric-value">5 / 10</span>
+          </div>
+          <div class="metric-bar">
+            <div class="metric-fill primary" style="width: 50%;"></div>
+          </div>
+          <p>報道機関に対する信頼。扇情的な見出しで下落し、複雑さを保持した報道で向上します。</p>
+        </div>
+        
+        <!-- Metric 8 -->
+        <div class="metric-card reveal">
+          <div class="metric-header">
+            <h4>AI依存度</h4>
+            <span class="metric-value">5 / 10</span>
+          </div>
+          <div class="metric-bar">
+            <div class="metric-fill secondary" style="width: 50%;"></div>
+          </div>
+          <p>社会対話や情報選別におけるAIの利用レベル。効率化の一方で、操作リスクの懸念も。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Flow Section -->
+  <section style="background: #fdfdfd; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding-top: 5rem; padding-bottom: 5rem;">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Time & Flow</span>
+        <h2 class="section-title">進行スケジュールと用途別バリアント</h2>
+        <p>※ボタンで時間バージョンを切り替え、各項目をクリックすると設計意図と詳細が表示されます</p>
+      </div>
+
+      <div class="tab-container reveal">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="tab-standard">Standard 240分（標準）</button>
+          <button class="tab-btn" data-tab="tab-public">Public 120分（図書館）</button>
+          <button class="tab-btn" data-tab="tab-lite">Lite 140分（デモ・試走）</button>
+          <button class="tab-btn" data-tab="tab-staff">Staff 180分（政治スタッフ）</button>
+          <button class="tab-btn" data-tab="tab-full">Full 300分以上（半日）</button>
+        </div>
+
+        <!-- Standard 240分 -->
+        <div class="tab-content active" id="tab-standard">
+          <div class="timeline">
+            <!-- Item 1 -->
+            <div class="timeline-item active">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:00 - 00:15</div>
+              <div class="timeline-card">
+                <h3>導入説明</h3>
+                <p>セッションの目的、政治的中立性の厳守、勝敗がないこと、および成果物（論点マップなど）の意義について共有します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  有意義な議論を行うために、参加スタンス「プレイトゥーコントリビュート（PtC：共有体験の質への貢献）」を共有し、二択化を超えて「複雑さを保持する」体験のゴールを明確にします。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:15 - 00:35</div>
+              <div class="timeline-card">
+                <h3>安全確認と役（ロール）の受け取り</h3>
+                <p>ロール離脱の手順、フリーズ/ストップ等の安全コマンドを練習したのち、各自に割り当てられたロールの「守りたい価値」と「内心の恐れ」を読み込みます。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  実在の政治や憲法、情報環境の対立を扱うため、キャラクターと参加者自身の思想を適切に分離し、精神的な負荷や対立から身を守る安全装置を徹底します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:35 - 01:05</div>
+              <div class="timeline-card">
+                <h3>資料読解と論点の把握</h3>
+                <p>エビデンス（証拠資料パケット）、論点カード、イベント予告シートを読み解き、憲法事項・法律事項・運用事項を切り分けて理解します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  対立を単なるスローガンや感情のぶつかり合いにしないため、あらかじめ用意された不完全で多層的な資料を読み比べ、背景にある事実や解釈の差異を把握します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:05 - 01:20</div>
+              <div class="timeline-card">
+                <h3>初回立場表明</h3>
+                <p>全員が順に、自分が演じるキャラクターとして「今、守りたい価値」と「最も恐れている失敗」を短く表明します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  各プレイヤーが自身の立ち位置を明確にし、お互いの背後にある合理性と「内心の恐れ」に触れ合うことで、対話の初期配置を確認します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:20 - 01:40</div>
+              <div class="timeline-card">
+                <h3>論点設定（アジェンダ選定）</h3>
+                <p>優先的に議題化する論点、国民向けに説明すべき対象、あえて今回「未解決にしておくべき論点」を選択・登録します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  「何を話し合うか」という議題設定そのものが衝突を生む構造、および個別の法律で対応できる課題を大きな憲法論に持ち込んでしまうすれ違いを観察します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:40 - 02:25</div>
+              <div class="timeline-card">
+                <h3>交渉・メディア/SNS対応</h3>
+                <p>アクター間の密談、公式発表、メディアへの回答、SNS上での見出し拡散などがリアルタイムに展開する中、説明責任を果たそうと模索します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  外部からのSNS反応や切り取り報道の圧力にさらされる中、保身や支持獲得のために「言葉を単純化」し、感情的な発信を余儀なくされる情報環境の罠を体験します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">02:25 - 02:55</div>
+              <div class="timeline-card">
+                <h3>イベント対応</h3>
+                <p>大規模災害の発生やAIによる偽動画の拡散など、社会を揺るがす具体的な「イベント」が投入され、瞬時の判断と対応を迫られます。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  危機時における意思決定のスピード（国家機能）と個人の自由・権利（人権保障）のトレードオフなど、判断が大きく揺らぐ極限状態での合意形成を試みます。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">02:55 - 03:25</div>
+              <div class="timeline-card">
+                <h3>公開説明案・未解決論点整理</h3>
+                <p>国民に説明できる合意事項、対立したまま未解決にする項目、法律・憲法・運用の切り分け表をドキュメントにまとめ、成果物とします。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  「無理な合意」を急ぐのではなく、合意できたことと「未解決のまま残した懸念」をありのままに記述し、説明責任と未解決性を成果にする重要性を学びます。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">03:25 - 04:00</div>
+              <div class="timeline-card">
+                <h3>ロール離脱 &amp; 構造のデブリーフ（振り返り）</h3>
+                <p>役職の名札を伏せて「自分自身」に戻り、ゲーム中の葛藤、熟議が崩壊した構造的な力学、現実社会への接続条件について振り返ります。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  これが最も重要なフェーズです。「誰が悪いか」という個人批判ではなく、「どのような情報環境や立場の力学が熟議不能を生んだか」をメタ視点から言語化します。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Public 120分 -->
+        <div class="tab-content" id="tab-public">
+          <div class="timeline">
+            <!-- Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:00 - 00:10</div>
+              <div class="timeline-card">
+                <h3>趣旨・安全説明</h3>
+                <p>これが政治討論集会ではなく、対話のあり方を学ぶ「公共学習プログラム」であることを確認し、安全ルールを共有します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  図書館などの公共空間で実施するにあたり、特定の政治的結論へ誘導される懸念を払い、誰もが安心して自分の意見を深めるための土壌を固めます。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:10 - 00:25</div>
+              <div class="timeline-card">
+                <h3>基礎資料の紹介</h3>
+                <p>憲法論議の背景、SNSとAIがもたらす情報環境の変化、および情報の多様性を保つ公共図書館の役割についてレクチャーを行います。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  知識レベル of 差を補い、現代の「情報環境の歪み」というシミュレーションの主要な背景について共通の理解を形成します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:25 - 00:35</div>
+              <div class="timeline-card">
+                <h3>ロール配布と役柄の確認</h3>
+                <p>参加者にアクターの役柄（市民、図書館、メディア、若者等を中心に編成）を割り当て、役と本人の同一化を避けつつ「守りたい価値」を確認します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  当事者としての立場を引き受けつつ、感情的になりすぎないよう「役と自分の距離」を保つ訓練を行います。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:35 - 01:00</div>
+              <div class="timeline-card">
+                <h3>体験セッション1: 複雑な論点の二択化</h3>
+                <p>設定された議題に対し、話し合いを進める中で「賛成か反対か」の二択の渦に巻き込まれていく過程をゲーム形式で体験します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  お互いが合理的に主張しているにもかかわらず、場全体としては議論が噛み合わなくなり、二極化していく構造的現象を体感します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:00 - 01:15</div>
+              <div class="timeline-card">
+                <h3>体験セッション2: 情報環境による論点変質</h3>
+                <p>メディア見出し、SNSのバズ、AIによる簡易要約といった情報加工の圧力が入り、論点が急速に圧縮・歪曲されていく様子を体験します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  ネット社会で対話がバグを起こす「デジタル情報プラットフォーム」の力をモデル化し、その利便性と認識操作リスクの両面を実感します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:15 - 01:35</div>
+              <div class="timeline-card">
+                <h3>問いの整理</h3>
+                <p>結論や合意を急ぐのではなく、社会で「この問題を二択にしないために、私たちは何を問い続けるべきか」を整理します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  「分かりやすい正解」に安易に逃げず、複雑さを抱えたまま考え続けるための「良質な問い」を整理することを体験の成果とします。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:35 - 01:55</div>
+              <div class="timeline-card">
+                <h3>振り返り（デブリーフ）</h3>
+                <p>役を離れ、何が対話を難しくし、何があればお互いの懸念が可視化されたかを参加者間で共有します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  「敵・味方」の構図から抜け出し、互いが抱く異なる「恐れ」を理解し、対立の構造そのものを他者と観察し合います。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:55 - 02:00</div>
+              <div class="timeline-card">
+                <h3>関連資料・図書紹介</h3>
+                <p>今回の対話をより深めるために役立つ書籍、Webサイト、公共図書館での情報検証方法などを提示します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  体験をその場限りのエンターテインメントで終わらせず、日常の学習や書籍アクセスにシームレスに接続します。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lite 140分 -->
+        <div class="tab-content" id="tab-lite">
+          <div class="timeline">
+            <!-- Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:00 - 00:10</div>
+              <div class="timeline-card">
+                <h3>導入・安全説明</h3>
+                <p>ゲームの目的を確認し、安全ルール（タイムアウト、フリーズ等）を簡単に共有します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  限られた時間内でも、政治的・思想的な対立が個人攻撃にならないよう、安全コマンドを短時間で確認します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:10 - 00:20</div>
+              <div class="timeline-card">
+                <h3>世界状況説明</h3>
+                <p>憲法改正論議、SNS世論、AI情報環境、主要メディアの動向をスピーディーにインプットします。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  時間制限があるため、要点に絞ったショートレクチャーでゲームの前提世界に入り込みやすくします。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:20 - 00:30</div>
+              <div class="timeline-card">
+                <h3>ロール配布・読み込み</h3>
+                <p>各自のロールカードを受け取り、表向きのプロフィールと、内心の「守りたい価値」「本音」を確認します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  あらかじめ一人ひとりに「本音」と「建前」、そして「恐れていること」を持たせることで、葛藤状態を速やかに再現します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:30 - 00:40</div>
+              <div class="timeline-card">
+                <h3>初回立場表明</h3>
+                <p>各ロールが30秒程度で、キャラクターとしての「今、守りたい価値」を簡単に表明します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  各自の主張と内心の「恐れ」を簡潔に開示し、互いの対立ポイントを素早く浮き彫りにします。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:40 - 00:55</div>
+              <div class="timeline-card">
+                <h3>論点設定</h3>
+                <p>今回の議論でフォーカスする優先論点を2〜3個に絞り込みます。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  話し合うべき議題の選定段階から、各アクターの利害とアプローチが衝突するすれ違いを観察します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:55 - 01:05</div>
+              <div class="timeline-card">
+                <h3>イベント1発生</h3>
+                <p>世論調査の結果、メディアの切り取り報道、SNSでの炎上といった、最初の社会イベントが投入されます。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  外部からの突発的な圧力や反応に対し、アクターたちが保身のために動き出すフェーズを作ります。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:05 - 01:25</div>
+              <div class="timeline-card">
+                <h3>政治・メディア対応</h3>
+                <p>コメント発表、アクター同士の密談、見出し作成、SNSでの発信を短い時間で行います。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  感情的な拡散が優位なネット空間や圧縮報道の中で、丁寧な議論が崩壊していく過程を体験します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:25 - 01:40</div>
+              <div class="timeline-card">
+                <h3>イベント2発生</h3>
+                <p>重大な有事、AI偽動画、国民投票を巡る法解釈の疑義など、より決定的な危機が投入されます。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  時間制限と有事の圧力に追われ、議論がさらに二択化する（または思考停止する）動きを再現します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:40 - 02:00</div>
+              <div class="timeline-card">
+                <h3>公開説明案作成</h3>
+                <p>限られた時間の中で、国民向けの声明として「説明可能なこと」「対立したまま未解決のこと」を文字にまとめます。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  無理やり合意することの難しさと、合意できない点（未解決論点）を明文化する作業の大切さを体験します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 10 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">02:00 - 02:20</div>
+              <div class="timeline-card">
+                <h3>ロール離脱・振り返り（デブリーフ）</h3>
+                <p>役職を外し、「なぜ話し合いが壊れてしまったのか」その原因と、次回どう改善したいかを話し合います。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  「熟議不能が起きた構造」を体験後すぐに客観的に分析し、Standard 240などの本格的な対話セッションへ進むための問題意識を持ち帰ります。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Staff 180分 -->
+        <div class="tab-content" id="tab-staff">
+          <div class="timeline">
+            <!-- Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:00 - 00:10</div>
+              <div class="timeline-card">
+                <h3>趣旨説明</h3>
+                <p>実務研修としての開催趣旨、政治的中立性、ロールプレイと本人の政治的思想の切り離しを明確にします。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  政策スタッフや議員秘書といった実務者向けに、特定の政局闘争ではなく、制度設計や説明責任のシミュレーションであることを再確認します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:10 - 00:30</div>
+              <div class="timeline-card">
+                <h3>ミニ講義: 憲法と法律・運用の切り分け</h3>
+                <p>憲法改正論議における実務上の区分（憲法レベル、個別法律レベル、行政運用レベル）や、情報技術が及ぼす影響について学びます。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  政治スローガンに流されず、「実際の制度アップデートとして何が必要か」を整理するための分析フレームを身につけます。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:30 - 00:45</div>
+              <div class="timeline-card">
+                <h3>ロール配布と説明責任の読み込み</h3>
+                <p>各ロールカードを受け取り、アクターが負っている「国民への説明責任」および「支持層からの要求と恐れ」を理解します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  実務家が最も葛藤する「外部の説明責任」と「内部の妥協できない本音」の挟み撃ち状態を作り出します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:45 - 01:10</div>
+              <div class="timeline-card">
+                <h3>立場表明と優先論点の抽出</h3>
+                <p>各自の立場と守るべき価値を表明し、どの改憲論点（緊急事態、デジタル、選挙等）を優先的に実務的議題に乗せるかを議論します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  感情論を配し、限られたリソースでどのアジェンダを切り分けるべきか、合意の余地があるかを実務的に見極めるフェーズです。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:10 - 01:40</div>
+              <div class="timeline-card">
+                <h3>イベント対応1: メディア・世論の圧力</h3>
+                <p>世論調査の大幅な変動、メディアによる文脈の切り取り報道、SNS上での激しい反発などに対応します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  ネットの即時的・感情的なバズが、いかに合意のための実務的ディティールを破壊してしまうかをシミュレートします。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:40 - 02:05</div>
+              <div class="timeline-card">
+                <h3>イベント対応2: 生成AI偽動画と法の限界</h3>
+                <p>AIプラットフォーム上での偽世論形成や偽動画の拡散、および国民投票広告規制の隙間といった複雑なイベントに対処します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  法律での規制（人権保障）と技術対応のスピード（国家機能・安全）が最も激突する技術的危機への対処力を試します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">02:05 - 02:30</div>
+              <div class="timeline-card">
+                <h3>国民向け説明資料の作成</h3>
+                <p>「争点整理表」「未解決論点リスト」「法律・憲法・運用の切り分け一覧」など、国民に提示できる成果物を作成します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  政治家や専門家の「身内の合意」ではなく、一般市民が納得して判断を下すための材料が十分に整理されているかを問い直します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">02:30 - 02:45</div>
+              <div class="timeline-card">
+                <h3>想定問答セッション</h3>
+                <p>記者の厳しい質問、反対派市民の鋭い追及、支持層からの「妥協するな」という要求に対し、作成した説明資料をもとに回答します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  単に文章を書くだけでなく、実際の質問に答える中で「説明の穴」や「無党派層の視点への配慮不足」を自覚させます。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">02:45 - 03:00</div>
+              <div class="timeline-card">
+                <h3>振り返り（デブリーフ）</h3>
+                <p>ロールを外し、実務として「どの時点で説明責任が崩壊したか」「対立を適切にコントロールする場を作るための条件は何か」を振り返ります。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  感情対立の彼方にあった、アクターごとの論理的な合理性と「恐れている有事の姿」を整理し、実務における制度設計に反映できる気付きを得ます。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full 300分以上 -->
+        <div class="tab-content" id="tab-full">
+          <div class="timeline">
+            <!-- Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:00 - 00:20</div>
+              <div class="timeline-card">
+                <h3>導入説明</h3>
+                <p>セッションの目的、政治的中立性、勝敗がないこと、および成果物（論点マップ・マトリクス等）の全体像を確認します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  半日に及ぶ深いワークに向けて、プレイヤー間の合意と参加姿勢（PtC）をしっかり醸成します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:20 - 00:45</div>
+              <div class="timeline-card">
+                <h3>役（ロール）の受け取り・対比確認</h3>
+                <p>各自のロールカードを読み込み、隣り合うロール同士で「何を守ろうとしており、何を最も恐れているか」を事前に相互確認します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  役との一体化（ドグマ化）を防ぎつつ、各ロールの内心にある構造的葛藤を深く理解させます。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">00:45 - 01:25</div>
+              <div class="timeline-card">
+                <h3>資料読解（ファクトチェック・分類ワーク）</h3>
+                <p>膨大なエビデンス資料パケットを読み、そこに書かれている内容を「客観的事実」「推測」「価値判断」「要検証の未確認情報」に分類します。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  資料自体の不完全さ、あるいは「同じ資料を読んでいるのに見出しや解釈が違ってしまう」情報環境の歪みを体現的に理解します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">01:25 - 02:00</div>
+              <div class="timeline-card">
+                <h3>立場表明と優先論点の抽出・合意不能点の設定</h3>
+                <p>各員が立場を表明した上で、今回議題とする優先論点を絞り込み、あらかじめ「今回は合意できないであろう対立点」を明確にします。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  「すべての合意」をゴールにするのではなく、対立点をあらかじめ前提とすることで、むしろ対話を可能にする逆説的な構造を学びます。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">02:00 - 02:50</div>
+              <div class="timeline-card">
+                <h3>交渉・メディア/SNS対応（第1ラウンド）</h3>
+                <p>アクター間の密談、共同声明の執筆、メディア見出しのバズ、SNS上での応酬など、激しい情報戦が展開されます。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  アクター個々の合理性が、圧縮された情報環境を通過する際、いかに容易にバグり、「熟議不能」を発生させるかを分析的に理解します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">02:50 - 03:05</div>
+              <div class="timeline-card">
+                <h3>中間休憩 (ロール維持)</h3>
+                <p>キャラクターの立場を維持したまま、15分間の休憩を設けます。必要に応じてOOC（メタ視点）の確認を行います。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  長時間のセッションにおける負荷を逃がしつつ、ゲーム進行の状況をメタな安全装置の枠組みから確認します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">03:05 - 03:50</div>
+              <div class="timeline-card">
+                <h3>複合イベントラウンド</h3>
+                <p>災害、AI偽動画、国民投票法疑義、国際情勢など、複数の危機イベントが同時に投入され、現場は大混乱に陥ります。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  ひとつの論点に気を取られている間に、別の深刻な危機（あるいは社会指標の低下）が社会を押しつぶしていく様子を再現します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">03:50 - 04:30</div>
+              <div class="timeline-card">
+                <h3>公開説明・想定問答（記者会見・市民説明）</h3>
+                <p>完成した公開説明案、未解決論点リスト、改善提案を提示し、記者会見や市民説明会を想定した激しい質問応酬を行います。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  自分たちだけで納得した説明が、いかに市民（無党派や若者）にとって理解しがたいものであったかを検証します。
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-time">04:30 - 05:20</div>
+              <div class="timeline-card">
+                <h3>構造デブリーフ &amp; 場の再設計ワーク</h3>
+                <p>ロールを完全に離脱した上で、熟議不能になった原因を可視化し、最後に「このような対立が起きないための『対話の場』をどう再設計すべきか」をワークします。</p>
+                <div class="timeline-detail">
+                  <strong>設計の意図:</strong><br>
+                  体験した対立とバグを、現実の政治不信や個人攻撃として残すのではなく、未来の合意形成をよくするための具体的な仕組みの創出（イノベーション）へと昇華させます。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Editions Section -->
+  <section class="section-container" style="padding-top: 5rem;">
+    <div class="section-header reveal">
+      <span class="section-tag">Editions</span>
+      <h2 class="section-title">社会の様々な現場へ届けるための調整</h2>
+      <p>
+        私たちは、このプログラムが政治的対立の火種になるのを防ぎ、純粋な学習と対話の機会として機能するよう、いくつかのバージョンを設計しています。
+      </p>
+    </div>
+    
+    <div class="feature-grid">
+      <!-- Ed 1 -->
+      <div class="feature-card reveal">
+        <h3>公共図書館・市民学習パッケージ</h3>
+        <p>
+          「特定の答えを押し付けず、自分で問い、考えるための情報と空間を提供する」という図書館の公共的な役割に寄り添った設計。政局的な対立要素を弱め、メディアリテラシーや情報検証の重要性を前面に押し出します。
+        </p>
+      </div>
+
+      <!-- Ed 2 -->
+      <div class="feature-card reveal">
+        <h3>学校・教育機関パッケージ</h3>
+        <p>
+          高校生や大学生が、政治的な知識量に関わらず参加できるようルールを平易にし、デジタル時代の「認識の自由」や「話し合うためのルール」について身近に学べるよう設計されたパッケージです。
+        </p>
+      </div>
+
+      <!-- Ed 3 -->
+      <div class="feature-card reveal">
+        <h3>行政・政治スタッフ向け実務研修</h3>
+        <p>
+          憲法と法律、運用コストの切り分けや、異なるステークホルダー（地方、IT企業、SNS世論）からの相反する圧力にどう対処すべきかをシミュレートする、実務者向けの高度なゲーム設計です。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <a href="index.html" class="logo">熟議不能社会</a>
+      <ul class="footer-links">
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="system.html">システム</a></li>
+        <li><a href="roles.html">登場人物</a></li>
+        <li><a href="documents.html">資料</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <p class="copyright">© CLOSS</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>設計ドキュメント - 熟議不能社会</title>
+  <meta name="description" content="「熟議不能社会」のゲーム設計書、ロール詳細、システムルール、ファシリテーションガイドなど、すべての企画・開発資料をオンラインで公開しています。">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- marked.js for Markdown parsing -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body class="docs-body">
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">熟議不能社会<span>共同開発プロジェクト</span></a>
+      <button class="nav-toggle" aria-label="メニューを開閉する">☰</button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">ホーム</a>
+        <a href="system.html" class="nav-link">システム</a>
+        <a href="roles.html" class="nav-link">登場人物（ロール）</a>
+        <a href="documents.html" class="nav-link active">資料</a>
+        <a href="contact.html" class="nav-link">共創に加わる・問合せ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Docs Nav Toggle -->
+  <div class="docs-mobile-nav-bar">
+    <button id="docs-sidebar-toggle" class="docs-sidebar-btn">📄 ドキュメント目次</button>
+    <span id="docs-mobile-title" class="docs-mobile-active-title">ドキュメントを選択</span>
+  </div>
+
+  <!-- Overlay for mobile sidebar (Moved outside wrapper to prevent grid layout breakage) -->
+  <div class="docs-sidebar-overlay" id="docs-sidebar-overlay"></div>
+
+  <!-- Docs Portal Layout -->
+  <div class="docs-wrapper">
+    <!-- Sidebar -->
+    <aside class="docs-sidebar" id="docs-sidebar">
+      <div class="docs-sidebar-section">
+        <h3>共通基本設計</h3>
+        <ul class="docs-menu-list">
+          <li><a href="#01_concept" data-file="../01_concept.md" class="docs-menu-item active">01. コンセプト</a></li>
+          <li><a href="#02_game_design" data-file="../02_game_design.md" class="docs-menu-item">02. ゲームデザイン</a></li>
+          <li><a href="#03_roles" data-file="../03_roles.md" class="docs-menu-item">03. 登場人物（旧版）</a></li>
+          <li><a href="#04_issue_modules" data-file="../04_issue_modules.md" class="docs-menu-item">04. 論点モジュール（旧版）</a></li>
+          <li><a href="#05_event_cards" data-file="../05_event_cards.md" class="docs-menu-item">05. イベントカード（旧版）</a></li>
+          <li><a href="#06_system" data-file="../06_system.md" class="docs-menu-item">06. 数値システム（旧版）</a></li>
+          <li><a href="#07_facilitation" data-file="../07_facilitation.md" class="docs-menu-item">07. ファシリテーション（旧版）</a></li>
+          <li><a href="#08_debrief" data-file="../08_debrief.md" class="docs-menu-item">08. 振り返り（旧版）</a></li>
+        </ul>
+      </div>
+
+      <div class="docs-sidebar-section">
+        <h3>DFS01 憲法テーマ実用モジュール</h3>
+        <ul class="docs-menu-list">
+          <li><a href="#dfs01_overview" data-file="../modules/DFS01_constitution_deliberation_failure/overview.md" class="docs-menu-item">01. 概要 (Overview)</a></li>
+          <li><a href="#dfs01_gm_runbook" data-file="../modules/DFS01_constitution_deliberation_failure/gm_runbook.md" class="docs-menu-item">02. 進行台本 (GM Runbook)</a></li>
+          <li><a href="#dfs01_time_design" data-file="../modules/DFS01_constitution_deliberation_failure/time_design_framework.md" class="docs-menu-item">03. 時間設計フレームワーク</a></li>
+          <li><a href="#dfs01_agency_design" data-file="../modules/DFS01_constitution_deliberation_failure/participant_agency_design.md" class="docs-menu-item">04. 参加者主体性設計</a></li>
+          <li><a href="#dfs01_player_briefing" data-file="../modules/DFS01_constitution_deliberation_failure/player_briefing.md" class="docs-menu-item">05. プレイヤー説明資料 (Player Briefing)</a></li>
+          <li><a href="#dfs01_role_cards" data-file="../modules/DFS01_constitution_deliberation_failure/role_cards.md" class="docs-menu-item">06. 登場人物カード (Role Cards)</a></li>
+          <li><a href="#dfs01_issue_cards" data-file="../modules/DFS01_constitution_deliberation_failure/issue_cards.md" class="docs-menu-item">07. 論点カード (Issue Cards)</a></li>
+          <li><a href="#dfs01_event_cards" data-file="../modules/DFS01_constitution_deliberation_failure/event_cards.md" class="docs-menu-item">08. イベントカード (Event Cards)</a></li>
+          <li><a href="#dfs01_evidence_packet" data-file="../modules/DFS01_constitution_deliberation_failure/evidence_packet.md" class="docs-menu-item">09. 証拠資料パケット (Evidence Packet)</a></li>
+          <li><a href="#dfs01_safety_tools" data-file="../modules/DFS01_constitution_deliberation_failure/safety_tools.md" class="docs-menu-item">10. 安全管理ツール (Safety Tools)</a></li>
+          <li><a href="#dfs01_indicator_guide" data-file="../modules/DFS01_constitution_deliberation_failure/indicator_update_guide.md" class="docs-menu-item">11. 指標更新ガイド</a></li>
+          <li><a href="#dfs01_debriefing" data-file="../modules/DFS01_constitution_deliberation_failure/debriefing_sheet.md" class="docs-menu-item">12. 振り返りシート (Debriefing)</a></li>
+          <li><a href="#dfs01_testplay_guide" data-file="../modules/DFS01_constitution_deliberation_failure/testplay_guide.md" class="docs-menu-item">13. テストプレイガイド</a></li>
+        </ul>
+      </div>
+
+      <div class="docs-sidebar-section">
+        <h3>用途別バリアント</h3>
+        <ul class="docs-menu-list">
+          <li><a href="#dfs01_variant_lite" data-file="../modules/DFS01_constitution_deliberation_failure/variants/DFS01_lite_140.md" class="docs-menu-item">140分 Lite (入口体験・デモ)</a></li>
+          <li><a href="#dfs01_variant_public" data-file="../modules/DFS01_constitution_deliberation_failure/variants/DFS01_public_library_120.md" class="docs-menu-item">120分 Public (図書館・公共)</a></li>
+          <li><a href="#dfs01_variant_staff" data-file="../modules/DFS01_constitution_deliberation_failure/variants/DFS01_policy_staff_180.md" class="docs-menu-item">180分 Staff (政策スタッフ)</a></li>
+          <li><a href="#dfs01_variant_standard" data-file="../modules/DFS01_constitution_deliberation_failure/variants/DFS01_standard_240.md" class="docs-menu-item">240分 Standard (標準)</a></li>
+          <li><a href="#dfs01_variant_full" data-file="../modules/DFS01_constitution_deliberation_failure/variants/DFS01_full_300.md" class="docs-menu-item">300分+ Full (半日)</a></li>
+        </ul>
+      </div>
+
+      <div class="docs-sidebar-section">
+        <h3>調査・背景資料</h3>
+        <ul class="docs-menu-list">
+          <li><a href="#research_brief" data-file="../00_research/research_brief.md" class="docs-menu-item">R01. リサーチブリーフ</a></li>
+          <li><a href="#evidence_map" data-file="../00_research/evidence_map.md" class="docs-menu-item">R02. エビデンスマップ</a></li>
+          <li><a href="#rhetoric_and_claim_formation_notes" data-file="../00_research/rhetoric_and_claim_formation_notes.md" class="docs-menu-item">R03. 主張形成ノート</a></li>
+          <li><a href="#trust_distrust_map" data-file="../00_research/trust_distrust_map.md" class="docs-menu-item">R04. 信頼・不信マップ</a></li>
+          <li><a href="#time_horizon_map" data-file="../00_research/time_horizon_map.md" class="docs-menu-item">R05. 時間軸マップ</a></li>
+          <li><a href="#protected_subject_map" data-file="../00_research/protected_subject_map.md" class="docs-menu-item">R06. 保護対象マップ</a></li>
+          <li><a href="#crisis_imagination_matrix" data-file="../00_research/crisis_imagination_matrix.md" class="docs-menu-item">R07. 危機想像力マトリクス</a></li>
+          <li><a href="#message_distortion_analysis" data-file="../00_research/message_distortion_analysis.md" class="docs-menu-item">R08. メッセージ歪曲分析</a></li>
+          <li><a href="#safeguard_comparison" data-file="../00_research/safeguard_comparison.md" class="docs-menu-item">R09. 防壁比較表</a></li>
+          <li><a href="#legislative_fact_map" data-file="../00_research/legislative_fact_map.md" class="docs-menu-item">R10. 立法事実マップ</a></li>
+          <li><a href="#existing_system_sufficiency_table" data-file="../00_research/existing_system_sufficiency_table.md" class="docs-menu-item">R11. 現行制度充足表</a></li>
+          <li><a href="#citizen_image_comparison" data-file="../00_research/citizen_image_comparison.md" class="docs-menu-item">R12. 市民像比較表</a></li>
+          <li><a href="#deliberation_venue_design_notes" data-file="../00_research/deliberation_venue_design_notes.md" class="docs-menu-item">R13. 熟議会場設計ノート</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="docs-content">
+      <!-- Loading indicator -->
+      <div id="docs-loader" class="docs-loader-container">
+        <div class="spinner"></div>
+        <p>ドキュメントを読み込んでいます...</p>
+      </div>
+
+      <!-- Error message container -->
+      <div id="docs-error" class="docs-error-container" style="display: none;">
+        <h3>読み込みエラー</h3>
+        <p id="docs-error-msg">ファイルを読み込めませんでした。パスが正しいか、またはローカルサーバー経由でアクセスしているかご確認ください。</p>
+        <button id="docs-retry-btn" class="btn btn-secondary">再試行</button>
+      </div>
+
+      <!-- Actual content -->
+      <article id="doc-content" class="markdown-body">
+        <!-- Rendered markdown goes here -->
+      </article>
+
+      <!-- Footer for Docs -->
+      <footer class="docs-footer">
+        <div class="footer-container">
+          <p class="copyright">© CLOSS</p>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/docs.js"></script>
+</body>
+</html>
