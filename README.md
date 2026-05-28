@@ -15,81 +15,91 @@ parent project: `Constitution_Deliberation_LARP`
 
 中心体験は「複雑さを保持すること」である。参加者は、どの複雑さを保持できたか、どこで二択化したか、どの立場の恐れを見落としたかを持ち帰る。共存条件が見つかってもよい。見つからなくてもよい。
 
-## リポジトリ構成
+---
+
+## 実施・運用の権威
+
+**実施に必要な定義はすべて `modules/DFS01_constitution_deliberation_failure/` にある。**
+
+GMとして実施する場合は、このディレクトリのルートレベルファイルを参照しなくてよい。
+`modules/DFS01_constitution_deliberation_failure/README.md` から読み始める。
+
+---
+
+## ディレクトリ構成
 
 ```text
 10_deliberation_failure_society/
-  README.md
-  DESIGN_PRINCIPLES.md
-  core/
-    README.md
-  themes/
-    constitution/
-      README.md
-  00_research/
-    research_brief.md
-    evidence_map.md
-    rhetoric_and_claim_formation_notes.md
-    trust_distrust_map.md
-    time_horizon_map.md
-    protected_subject_map.md
-    crisis_imagination_matrix.md
-    message_distortion_analysis.md
-    safeguard_comparison.md
-    legislative_fact_map.md
-    existing_system_sufficiency_table.md
-    citizen_image_comparison.md
-    deliberation_venue_design_notes.md
-  01_concept.md
-  02_game_design.md
-  03_roles.md
-  04_issue_modules.md
-  05_event_cards.md
-  06_system.md
-  07_facilitation.md
-  08_debrief.md
-  09_public_library_version.md
-  10_political_staff_version.md
-  assets/
-    README.md
-  printables/
-    README.md
-  testplay/
-    README.md
+├── 【設計思想層】（権威文書）
+│   ├── README.md                    ← このファイル
+│   ├── DESIGN_PRINCIPLES.md         ← 最上位設計指針
+│   └── PROJECT_COMPLETION_ROADMAP.md
+│
+├── 【概念・提案アーカイブ層】
+│   ├── 01_concept.md               ← 思想的前提（上位原則）
+│   ├── 09_public_library_version.md ← 外部提案メモ
+│   ├── 10_political_staff_version.md ← 外部提案メモ
+│   └── 00_archive/                 ← 初期設計メモ（歴史記録）
+│       └── README.md               ← アーカイブの説明
+│
+├── 【実施・運用層】（唯一の権威）
+│   └── modules/DFS01_constitution_deliberation_failure/
+│       ├── README.md               ← 実施の出発点
+│       ├── gm_runbook.md
+│       ├── role_cards.md
+│       ├── event_cards.md
+│       ├── issue_cards.md
+│       ├── evidence_packet.md
+│       ├── (他の実施定義ファイル)
+│       └── variants/               ← 版別タイムテーブル
+│           ├── DFS01_public_library_120.md
+│           ├── DFS01_standard_140.md
+│           ├── DFS01_policy_staff_180.md
+│           ├── DFS01_multi_240.md
+│           └── DFS01_full_300.md
+│
+├── 【印刷出力層】
+│   └── printables/                 ← 印刷用資料（要同期確認）
+│
+├── 【記録層】
+│   └── testplay/                   ← テストプレイ記録の置き場
+│       └── TESTPLAY_REPORT_TEMPLATE.md
+│
+└── 【研究資料層】
+    └── 00_research/                ← 設計参照資料
 ```
+
+---
+
+## バージョン一覧
+
+| 版 | 正式名称 | 時間 | 向いている用途 |
+|---|---|---:|---|
+| DFS01-Public | DFS01_public_library_120.md | 120分 | 図書館・公共施設・体験デモ |
+| DFS01-Standard | DFS01_standard_140.md | 140分 | 標準実施単位（1テーマ完全版） |
+| DFS01-Staff | DFS01_policy_staff_180.md | 180分 | 政策スタッフ・議員インターン研修 |
+| DFS01-Multi | DFS01_multi_240.md | 240分 | 複数テーマ・憲法審査会型 |
+| DFS01-Full | DFS01_full_300.md | 300分+ | 半日研修・研究会 |
+
+DFS01の標準実施単位は **DFS01-Standard 140（1テーマ）** である。
+
+---
+
+## 00_archive/ について
+
+`00_archive/` には DFS01 初期設計フェーズ（2025〜2026）の設計メモが保管されている。
+現行の実施定義はすべて `modules/DFS01_constitution_deliberation_failure/` にある。
+実施時にアーカイブを参照する必要はない。
+
+---
 
 ## CDLARP内での位置づけ
 
 このプロジェクトは、`Constitution_Deliberation_LARP` の下位プロトタイプとして配置する。
 
-ただし、これは「憲法専用シナリオに閉じる」という意味ではない。現時点では、憲法改正論議を最初のテーマ実装として使い、熟議不能の一般構造を抽出していく。
+現時点では、憲法改正論議を最初のテーマ実装として使い、熟議不能の一般構造を抽出していく。将来的にAIガバナンス、災害対応、地方政治、教育、メディア不信などを扱う場合は、別モジュールまたは `themes/` 以下に追加する。
 
-- `core/`: 熟議不能を起こす一般構造、場の設計、情報歪曲、信頼/不信、主張形成などを整理する。
-- `themes/constitution/`: 憲法論議を題材にしたテーマ固有の素材を整理する。
-- 既存の `00_research/` と `01_concept.md` 以降の設計資料は、当面は憲法テーマを起点にした試作資料として扱う。
-
-将来的にAIガバナンス、災害対応、地方政治、教育、メディア不信などを扱う場合は、`themes/` 以下に新しいテーマを追加する。
-
-## 現在のステータス
-
-status: prototype draft
-
-DFS01の標準実施時間は240分とする。従来の140分版は、標準版ではなく入口体験・圧縮デモ版として扱う。後続で、図書館向け公共教養版、大学授業向けアクティブラーニング版、政治家インターン・秘書向け研修版、市民参加型タウンミーティング版へ展開する。
-
-## 完成ロードマップ
-
-- `PROJECT_COMPLETION_ROADMAP.md`
-
-当面の目標は、Markdownベースで印刷して回せる140分テストプレイ可能版を作ることである。
-
-## モジュールライブラリ
-
-- `modules/README.md`
-- `modules/DFS01_constitution_deliberation_failure/`
-
-DFSは、今後テーマを増やせるように、M01型の実施可能モジュール構造で管理する。
-
-最初の標準モジュールは `DFS01_constitution_deliberation_failure/` であり、憲法論議を題材にした240分版として作成する。140分版は `variants/DFS01_lite_140.md` に分離する。
+---
 
 ## 参照すべき共通ナレッジ
 
@@ -100,6 +110,8 @@ DFSは、今後テーマを増やせるように、M01型の実施可能モジ�
 - `../../../00_common/KNOWLEDGE/JAPAN_CONSTITUTION_FULL_TEXT.md`
 
 憲法条文を参照・引用・要約する場合は、記憶ではなく `JAPAN_CONSTITUTION_FULL_TEXT.md` またはe-Gov原文を確認する。
+
+---
 
 ## 設計上の基本姿勢
 

@@ -2,7 +2,7 @@
 
 ## バージョン別の印刷物一覧
 
-| 資料 | Public 120 | Lite 140 | Staff 180 | Standard 240 | Full 300+ |
+| 資料 | Public 120 | Standard 140 | Staff 180 | Multi 240 | Full 300+ |
 |---|:---:|:---:|:---:|:---:|:---:|
 | player_briefing | ○ | ○ | ○ | ○ | ○ |
 | safety_tools | ○ | ○ | ○ | ○ | ○ |

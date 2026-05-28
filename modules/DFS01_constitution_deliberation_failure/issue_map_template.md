@@ -10,7 +10,7 @@ DFS01の主成果物。このマップが、複雑さを保持したことの痕
 ## セッション情報
 
 - 日時:
-- 版（Public 120 / Lite 140 / Staff 180 / Standard 240 / Full 300+）:
+- 版（Public 120 / Standard 140 / Staff 180 / Multi 240 / Full 300+）:
 - 参加者数:
 - 扱った論点:
 

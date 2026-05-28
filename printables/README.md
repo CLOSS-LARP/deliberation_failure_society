@@ -6,7 +6,7 @@
 
 ## 現在の資料
 
-- `GM_RUNBOOK_140.md`: 旧140分版GM進行台本。現行の140分実施は `../modules/DFS01_constitution_deliberation_failure/variants/DFS01_lite_140.md` を参照する
+- `GM_RUNBOOK_140.md`: 旧140分版GM進行台本。現行の140分実施は `../modules/DFS01_constitution_deliberation_failure/variants/DFS01_standard_140.md` を参照する
 - `PARTICIPANT_BRIEF.md`: 参加者向け導入シート
 - `ROLE_CARDS.md`: 初回版ロールカード14枚
 - `ISSUE_CARDS_INITIAL_SET.md`: 初回推奨論点カード5枚

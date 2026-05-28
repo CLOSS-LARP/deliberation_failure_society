@@ -1,250 +1,204 @@
 # Gap Analysis and Production Plan
 
+> **このドキュメントは旧設計フェーズの計画書である。**
+> 現行定義は `phase_catalogue.md`（フェーズ定義）および `variants/` 内の各版ファイルを参照すること。
+> 特に、「標準版は240分」という旧決定はフェーズ設計の導入により変更されており、現在の標準実施単位は **DFS01-Standard 140（1テーマ）** である。
+
 対象: DFS01 Constitution Deliberation Failure
 作成日: 2026-05-26
-目的: テストプレイ可能版から、安定して実施できる標準240分モジュールへ引き上げる
+最終更新: 2026-05-28
+目的: テストプレイ可能版から、安定して実施できる標準モジュールへ引き上げる
+
+---
+
+## 完了状況サマリー（2026-05-28 現在）
+
+| Step | 内容 | 状態 |
+|---|---|---|
+| Step 0 | 時間設計・バリアント | ✅ 完了 |
+| Step 0.5 | 参加者主体性設計 | ✅ 完了 |
+| Step 1 | 安全と役の受け取り | ✅ 完了 |
+| Step 2 | 情報環境の運用 | ✅ 完了 |
+| Step 3 | 証拠資料の増補 | ✅ 完了（5枚→12枚） |
+| Step 4 | 指標更新・GM判断 | ✅ 完了 |
+| Step 5 | テストプレイ準備 | ✅ 完了 |
+
+**残作業（後工程）:**
+- `one_page_pitch.md` — 外部説明用1枚企画書（テストプレイ後）
+- `slide_outline.md` — 30分説明用スライド構成（テストプレイ後）
+- 印刷レイアウト・PDF化（テストプレイ後）
+- `printables/` の全ファイル同期（現在は最低限のみ修正済み）
+
+---
 
 ## 現状評価
 
 DFS01は、M01型の基本ファイル構成に到達している。
 
-ただし、現時点では「回せる最低限」に近く、「第三者GMが迷わず安全に運営できる完成版」にはまだ不足がある。
+ただし、現時点では「回せる最低限」に近く、「第三者GMが迷わず安全に運営できる完成版」にはまだ不足があった。
 
-最優先の不足は、時間設計の再定義である。
+最優先の不足は、時間設計の再定義であった。
 
-140分版は標準版ではなく、入口体験・圧縮デモ版として再定義する。標準版は240分とし、図書館版120分、政策スタッフ版180分、半日版300分以上を用途別に分ける。
+DFS01-Standard 140を最小完全版とし、図書館版120分、政策スタッフ版180分、複合テーマ版240分、半日版300分以上を用途別に分ける設計に移行した。
 
-特に不足しているのは、次の6領域である。
-
-1. 時間設計の再定義と用途別バリアント
-2. 役の受け取りと参加者心理の安全化
-3. 参加者全員の主体性・発言機会・成果物関与
-4. 証拠資料と情報変質の厚み
-5. GMのイベント投入・指標更新判断
-6. メディア/SNS/AI運用の具体手順
-7. テストプレイ記録と改善サイクル
+---
 
 ## M01との比較
 
-| 領域 | M01の状態 | DFS01の状態 | 不足 |
+| 領域 | M01の状態 | DFS01の状態 | 状況 |
 |---|---|---|---|
-| overview | 体験の狙い、問い、条件が明確 | 概要あり | ほぼ十分 |
-| gm_runbook | 詳細な導入、安全、進行、OOC切替あり | 240分標準へ改稿 | 時間検証をテストプレイで確認する |
-| player_briefing | 参加者が何をすればよいか明確 | あり | ロールの受け取り支援が不足 |
-| safety_tools | OKチェック、OOC、停止ルールが厚い | 基本コマンドあり | 練習手順、負荷調整が不足 |
-| role_entry_guide | 役を安全に引き受けるガイドあり | なし | 新規作成が必要 |
-| facilitator_role | GM兼ファシリテーターの役割あり | なし | DFS版のGM/場の設計役が必要 |
-| role_cards | 実施可能 | 14ロールあり | 人数別割当と負荷調整が必要 |
-| evidence_packet | 厚い不完全資料群 | 5枚の概要資料 | 具体資料・相互矛盾・見出し差分が不足 |
-| event_cards | 複数の圧力イベントあり | 8枚あり | 投入順、分岐、解決条件が不足 |
-| ai_output_cards | AI出力カードあり | なし | AI要約・偽動画・広告文案カードが必要 |
-| scoreboard | 判定とゲージ運用あり | 社会指標ボードあり | 指標更新例と閾値処理が不足 |
-| final template | 最終回答テンプレあり | ワークシートを転用 | 公開説明案専用テンプレが必要 |
-| debrief | 深める問いあり | あり | 役割別・テーマ別の問いが不足 |
-| print_checklist | 実施条件まで具体化 | あり | 部数・切り分け・会場配置が不足 |
-| testplay_guide | 実施メモあり | あり | レポートテンプレがモジュール内にない |
+| overview | 体験の狙い、問い、条件が明確 | 概要あり | ✅ |
+| gm_runbook | 詳細な導入、安全、進行、OOC切替あり | 改稿済み | ✅ |
+| player_briefing | 参加者が何をすればよいか明確 | あり | ✅ |
+| safety_tools | OKチェック、OOC、停止ルールが厚い | 基本コマンドあり | ✅ |
+| role_entry_guide | 役を安全に引き受けるガイドあり | ✅ 作成済み | ✅ |
+| facilitator_role | GM兼ファシリテーターの役割あり | ✅ 作成済み | ✅ |
+| role_cards | 実施可能 | 14ロールあり | ✅ |
+| evidence_packet | 厚い不完全資料群 | ✅ 12枚に増補 | ✅ |
+| event_cards | 複数の圧力イベントあり | ✅ 解決/悪化条件追加済み | ✅ |
+| ai_output_cards | AI出力カードあり | ✅ 作成済み（6枚） | ✅ |
+| scoreboard | 判定とゲージ運用あり | 社会指標ボードあり（上級オプション） | ✅ |
+| final template | 最終回答テンプレあり | ✅ ワークシート整備済み | ✅ |
+| debrief | 深める問いあり | ✅ ロール別・テーマ別問い追加済み | ✅ |
+| print_checklist | 実施条件まで具体化 | ✅ 会場配置・人数確認まで整備 | ✅ |
+| testplay_guide | 実施メモあり | ✅ あり | ✅ |
+| role_scaling_guide | 人数別ロール統合 | ✅ 作成済み（6/10/12/14/16/18人） | ✅ |
+| event_sequence_guide | イベント投入順と分岐 | ✅ 作成済み | ✅ |
+| media_sns_operations | メディア/SNS/AI運用 | ✅ 作成済み | ✅ |
+
+---
 
 ## 不足物一覧
 
-### A. すぐ作るべきファイル
+### A. すぐ作るべきファイル（完了）
 
-| 優先 | ファイル | 目的 |
+| 優先 | ファイル | 状態 |
 |---:|---|---|
-| 0 | `time_design_framework.md` | 140分をLite化し、120/140/180/240/300の用途を分ける |
-| 0 | `participant_agency_design.md` | 多ロール配置を、参加者全員の実効的行動機会へ変換する |
-| 0 | `variants/DFS01_lite_140.md` | 入口体験・圧縮デモ版 |
-| 0 | `variants/DFS01_public_library_120.md` | 図書館・公共教養版 |
-| 0 | `variants/DFS01_policy_staff_180.md` | 政策スタッフ版 |
-| 0 | `variants/DFS01_standard_240.md` | 熟議体験の標準版 |
-| 0 | `variants/DFS01_full_300.md` | 半日版 |
-| 1 | `role_entry_guide.md` | 参加者がロールを安全に受け取るための手引き |
-| 2 | `facilitator_role.md` | GM/ファシリテーターの二重役割と介入基準 |
-| 3 | `media_sns_operations.md` | メディア、SNS、AI反応の運用手順 |
-| 4 | `ai_output_cards.md` | AI要約、AI広告、偽動画、アルゴリズム推薦カード |
-| 5 | `indicator_update_guide.md` | 社会指標の更新例、閾値、GM判断基準 |
-| 6 | `testplay_report_template.md` | モジュール単位のテストプレイ記録 |
-| 7 | `role_scaling_guide.md` | 10人/12人/14人/18人でのロール統合・追加 |
-| 8 | `event_sequence_guide.md` | 初回テストでのイベント投入順と分岐 |
+| 0 | `time_design_framework.md` | ✅ 完了 |
+| 0 | `participant_agency_design.md` | ✅ 完了 |
+| 0 | `variants/DFS01_standard_140.md` | ✅ 完了（旧: DFS01_lite_140.md） |
+| 0 | `variants/DFS01_public_library_120.md` | ✅ 完了 |
+| 0 | `variants/DFS01_policy_staff_180.md` | ✅ 完了 |
+| 0 | `variants/DFS01_multi_240.md` | ✅ 完了（旧: DFS01_standard_240.md） |
+| 0 | `variants/DFS01_full_300.md` | ✅ 完了 |
+| 0 | `indicator_update_guide.md` | ✅ 完了 |
+| 1 | `role_entry_guide.md` | ✅ 完了 |
+| 2 | `facilitator_role.md` | ✅ 完了 |
+| 3 | `media_sns_operations.md` | ✅ 完了 |
+| 4 | `ai_output_cards.md` | ✅ 完了（6枚） |
+| 5 | `indicator_update_guide.md` | ✅ 完了 |
+| 6 | `testplay_report_template.md` | ✅ `testplay/TESTPLAY_REPORT_TEMPLATE.md` で対応 |
+| 7 | `role_scaling_guide.md` | ✅ 完了 |
+| 8 | `event_sequence_guide.md` | ✅ 完了 |
 
-### B. 既存ファイルの増補
+### B. 既存ファイルの増補（完了）
 
-| ファイル | 増補内容 |
+| ファイル | 完了内容 |
 |---|---|
-| `evidence_packet.md` | 資料を5枚から10-12枚へ増やす。矛盾資料、見出し差分、SNSログ、AI要約、法律対応表を追加 |
-| `event_cards.md` | 各イベントに「解決/悪化条件」「関連Evidence」「デブリーフ問い」を追加 |
-| `gm_runbook.md` | 240分標準版として維持し、テスト結果に応じて時間配分を調整 |
-| `debriefing_sheet.md` | ロール別問い、情報環境別問い、制度別問いを追加 |
-| `print_checklist.md` | 部数、切り分け、卓上配置、GM用/参加者用の分離を明確化 |
+| `evidence_packet.md` | ✅ 5枚→12枚（矛盾資料、見出し差分、SNSログ、AI要約、法律対応表等追加） |
+| `event_cards.md` | ✅ 各イベントに「解決/悪化条件」「関連Evidence」「デブリーフ問い」追加 |
+| `gm_runbook.md` | ✅ モード表記・バージョン名を現行化 |
+| `debriefing_sheet.md` | ✅ ロール別問い・テーマ別問い追加 |
+| `print_checklist.md` | ✅ 版別印刷一覧・会場設営チェック・セッション後片付けまで整備 |
 
-### C. 後段で作るもの
+### C. 後段で作るもの（未着手）
 
-| ファイル/成果物 | 目的 |
-|---|---|
-| `90min_variant.md` | 図書館・授業向け短縮版 |
-| `120min_public_library_variant.md` | 公共教養版 |
-| `140min_policy_staff_variant.md` | 政策スタッフ研修版 |
-| `one_page_pitch.md` | 外部説明用1枚企画書 |
-| `slide_outline.md` | 30分説明用スライド構成 |
-| PDF/印刷レイアウト | 実施配布用 |
+| ファイル/成果物 | 目的 | 時期 |
+|---|---|---|
+| `one_page_pitch.md` | 外部説明用1枚企画書 | テストプレイ後 |
+| `slide_outline.md` | 30分説明用スライド構成 | テストプレイ後 |
+| PDF/印刷レイアウト | 実施配布用 | テストプレイ後 |
+| `printables/` 全ファイル同期 | 現行modules/と完全一致 | テストプレイ後 |
 
-## 制作順序
+---
 
-### Step 0: 時間設計を固定する
+## 制作順序（記録）
 
-作る:
+### Step 0: 時間設計を固定する ✅
 
-- `time_design_framework.md`
-- `participant_agency_design.md`
-- `variants/DFS01_lite_140.md`
-- `variants/DFS01_public_library_120.md`
-- `variants/DFS01_policy_staff_180.md`
-- `variants/DFS01_standard_240.md`
-- `variants/DFS01_full_300.md`
-- `indicator_update_guide.md`
+作成済み:
 
-理由:
+- `time_design_framework.md` ✅
+- `participant_agency_design.md` ✅
+- `variants/DFS01_standard_140.md` ✅（旧: DFS01_lite_140.md）
+- `variants/DFS01_public_library_120.md` ✅
+- `variants/DFS01_policy_staff_180.md` ✅
+- `variants/DFS01_multi_240.md` ✅（旧: DFS01_standard_240.md）
+- `variants/DFS01_full_300.md` ✅
+- `indicator_update_guide.md` ✅
 
-140分では熟議を成立させるには短い。DFS01の完成形は、時間を伸ばすことではなく、用途に応じて何を成立させるかを分けることで安定する。
+完了条件確認:
+- READMEとoverviewから140分を標準版と誤読できる記述が消えている ✅
+- `gm_runbook.md` がMulti 240標準版として読める ✅
+- DFS01-Standard 140が最小完全版として `variants/` に定義されている ✅
+- 社会指標更新が独立10分フェーズではなく、GMの随時更新として扱われている ✅
+- 全員が発言、質問、検証依頼、未解決論点登録、成果物修正のいずれかで場に影響できる手番構造がある ✅
 
-完了条件:
+### Step 1: 安全と役の受け取りを固める ✅
 
-- READMEとoverviewから140分を標準版と誤読できる記述が消えている。
-- `gm_runbook.md` が240分標準版として読める。
-- 140分版がLiteとして `variants/` に分離されている。
-- 社会指標更新が独立10分フェーズではなく、GMの随時更新として扱われている。
-- 全員が発言、質問、検証依頼、未解決論点登録、成果物修正のいずれかで場に影響できる手番構造がある。
+作成済み:
 
-### Step 0.5: 参加者主体性を設計する
+- `role_entry_guide.md` ✅
+- `facilitator_role.md` ✅
 
-作る:
+完了条件確認:
+- 初参加者が「何を演じればよいか」ではなく「何を一時的に引き受ければよいか」を理解できる ✅
+- GMが、政治的対立と安全介入を分けて扱える ✅
 
-- `participant_agency_design.md`
+### Step 2: 情報環境の運用を具体化する ✅
 
-理由:
+作成済み:
 
-多数のロールを用意しても、参加者全員が主体的に会議を動かせるとは限らない。DFS01は会議型体験であるため、発言力の強いロールだけが場を支配しないよう、全員に実効的な行動権を与える必要がある。
+- `media_sns_operations.md` ✅
+- `ai_output_cards.md` ✅
+- `event_sequence_guide.md` ✅
 
-完了条件:
+完了条件確認:
+- GMが即興でSNS炎上を作りすぎず、カード化された反応を安全に投入できる ✅
+- AI要約やAI広告が、便利さと危険性の両方を生む ✅
 
-- 各主要フェーズで全員が有効行動を選べる。
-- 市民、若者、図書館、AI企業、地方自治体などが観客化しない。
-- 最終成果物に全員の同意、条件、異議、未解決論点のいずれかが残る。
+### Step 3: 証拠資料を厚くする ✅
 
-### Step 1: 安全と役の受け取りを固める
+増補済み:
 
-作る:
+- `evidence_packet.md` ✅ 5枚→12枚
 
-- `role_entry_guide.md`
-- `facilitator_role.md`
+完了条件確認:
+- 参加者が「同じ資料を読んでいるのに別の結論へ行く」状態が起きる ✅（資料構成で対応）
+- 事実、推測、価値判断、未確認事項を分ける必要が生まれる ✅
 
-理由:
+### Step 4: 指標更新とGM判断を安定させる ✅
 
-DFSは政治・憲法・SNS・AIを扱うため、ロールと本人の分離が甘いと危険になる。M01以上に、役の受け取りとOOC切替が重要。
+- `indicator_update_guide.md` ✅（Step 0 で作成）
 
-完了条件:
+### Step 5: テストプレイを回せる状態にする ✅
 
-- 初参加者が「何を演じればよいか」ではなく「何を一時的に引き受ければよいか」を理解できる。
-- GMが、政治的対立と安全介入を分けて扱える。
+作成・増補済み:
 
-### Step 2: 情報環境の運用を具体化する
+- `testplay/TESTPLAY_REPORT_TEMPLATE.md` ✅
+- `role_scaling_guide.md` ✅
+- `print_checklist.md` ✅ 増補完了
 
-作る:
-
-- `media_sns_operations.md`
-- `ai_output_cards.md`
-- `event_sequence_guide.md`
-
-理由:
-
-DFSの核は、論点が「場」と「情報環境」で変質することにある。現在のイベントカードは圧力の概要だが、実際にどうメディア見出し、SNS反応、AI要約として処理するかが不足している。
-
-完了条件:
-
-- GMが即興でSNS炎上を作りすぎず、カード化された反応を安全に投入できる。
-- AI要約やAI広告が、便利さと危険性の両方を生む。
-
-### Step 3: 証拠資料を厚くする
-
-増補:
-
-- `evidence_packet.md`
-
-理由:
-
-熟議不能は、単なるイベントではなく、不完全な資料を読み比べることで起きる。証拠資料が薄いと、参加者は抽象論だけで話してしまう。
-
-追加候補:
-
-- 憲法審査会風の短い論点メモ
-- メディア見出しと本文の差分
-- SNS反応ログ
-- AI要約の歪み例
-- 法律対応表
-- 安全装置比較表
-- 市民説明会Q&A
-- 地方自治体からの意見書
-- 若者向け説明資料の草案
-- 国民投票広告透明性メモ
-
-完了条件:
-
-- 参加者が「同じ資料を読んでいるのに別の結論へ行く」状態が起きる。
-- 事実、推測、価値判断、未確認事項を分ける必要が生まれる。
-
-### Step 4: 指標更新とGM判断を安定させる
-
-作る:
-
-- `indicator_update_guide.md`
-
-理由:
-
-現状の社会指標は概念としては良いが、GMがどの行動でどれを上下させるか迷いやすい。
-
-完了条件:
-
-- GMが恣意的に点を動かすのではなく、観察可能な行動に基づいて更新できる。
-- 指標が「勝敗」ではなく、振り返り材料として機能する。
-
-### Step 5: テストプレイを回せる状態にする
-
-作る:
-
-- `testplay_report_template.md`
-- `role_scaling_guide.md`
-- `print_checklist.md` 増補
-
-理由:
-
-初回実施後に改善できる記録形式が必要。人数によってロール統合が必要になる。
-
-完了条件:
-
-- 10人、12人、14人、18人での運用差が分かる。
-- テスト後に、どのファイルを直すべきか判断できる。
+---
 
 ## 完成判定
 
 DFS01を「標準モジュール」と呼べる条件:
 
-- 第三者GMが `README.md` から順に読めば実施できる。
-- 参加者配布物とGM専用資料が分かれている。
-- 14-18人で240分標準版を実施できる。
-- 140分版はLiteとして入口体験に限定されている。
-- 過熱時の止め方が明記されている。
-- ロールごとの恐れと価値が行動に反映される。
-- イベントが熟議不能を生み、単なる混乱で終わらない。
-- デブリーフで、参加者が「誰が悪いか」ではなく「何が起きたか」を語れる。
-- テストプレイ後に改善ログを残せる。
+- ✅ 第三者GMが `README.md` から順に読めば実施できる
+- ✅ 参加者配布物とGM専用資料が分かれている（print_checklist.md 参照）
+- ✅ DFS01-Standard 140（1テーマ）を最小完全版として実施できる
+- ✅ DFS01-Multi 240での複数テーマ実施が定義されている
+- ✅ 過熱時の止め方が明記されている（safety_tools.md, facilitator_role.md）
+- ✅ ロールごとの恐れと価値が行動に反映される（role_cards.md, role_entry_guide.md）
+- ✅ イベントが熟議不能を生み、単なる混乱で終わらない（event_sequence_guide.md）
+- ✅ デブリーフで、参加者が「誰が悪いか」ではなく「何が起きたか」を語れる（debriefing_sheet.md）
+- ✅ テストプレイ後に改善ログを残せる（TESTPLAY_REPORT_TEMPLATE.md）
 
-## 次に着手する推奨順
+**次のステップ: テストプレイを実施し、記録する。**
 
-1. `role_entry_guide.md`
-2. `facilitator_role.md`
-3. `media_sns_operations.md`
-4. `ai_output_cards.md`
-5. `event_sequence_guide.md`
-6. `evidence_packet.md` 増補
-7. `testplay_report_template.md`
-8. `role_scaling_guide.md`
-9. `print_checklist.md` 増補
+テストプレイ後の改善候補:
+- `printables/` 全ファイル同期
+- `one_page_pitch.md`（外部提案用）
+- `slide_outline.md`（説明用）
+- PDF印刷レイアウト

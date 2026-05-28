@@ -1,6 +1,8 @@
 # Issue Cards: Initial Set
 
-熟議不能社会 140分テストプレイ版
+> ※ このファイルは `modules/DFS01_constitution_deliberation_failure/issue_cards.md` の印刷用コピーです。最新版との同期を確認してください。
+
+熟議不能社会 DFS01（印刷用）
 
 ## 使い方
 
