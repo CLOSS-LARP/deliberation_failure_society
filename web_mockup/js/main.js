@@ -43,44 +43,57 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Contact Form Mock (Security-First & Co-creation wording)
+  // Contact Form (Formspree)
   const contactForm = document.getElementById('contact-form');
   const modal = document.getElementById('success-modal');
   const modalClose = document.getElementById('modal-close');
 
   if (contactForm && modal) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      
+
       const nameInput = document.getElementById('form-name');
       const emailInput = document.getElementById('form-email');
       const messageInput = document.getElementById('form-message');
-      
+
       if (!nameInput.value.trim() || !emailInput.value.trim() || !messageInput.value.trim()) {
         alert('必須項目をすべて入力してください。');
         return;
       }
 
       const name = nameInput.value;
-      
-      // Simulate loading state
       const submitBtn = contactForm.querySelector('button[type="submit"]');
       const originalText = submitBtn.textContent;
       submitBtn.disabled = true;
       submitBtn.textContent = '送信中...';
 
-      setTimeout(() => {
-        contactForm.reset();
+      // _replyto に送信者メールをセット
+      const replyToInput = contactForm.querySelector('input[name="_replyto"]');
+      if (replyToInput) replyToInput.value = emailInput.value;
+
+      try {
+        const response = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { 'Accept': 'application/json' }
+        });
+
         submitBtn.disabled = false;
         submitBtn.textContent = originalText;
-        
-        const modalNameSpan = document.getElementById('modal-user-name');
-        if (modalNameSpan) {
-          modalNameSpan.textContent = name;
-        }
 
-        modal.classList.add('active');
-      }, 1000);
+        if (response.ok) {
+          contactForm.reset();
+          const modalNameSpan = document.getElementById('modal-user-name');
+          if (modalNameSpan) modalNameSpan.textContent = name;
+          modal.classList.add('active');
+        } else {
+          alert('送信に失敗しました。しばらく後にもう一度お試しください。');
+        }
+      } catch (_) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+        alert('ネットワークエラーが発生しました。接続を確認してお試しください。');
+      }
     });
   }
 

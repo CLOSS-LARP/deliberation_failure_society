@@ -40,8 +40,13 @@
   <section style="padding-top: 1rem; padding-bottom: 6rem;">
     <div class="section-container">
       <div class="contact-container reveal">
-        <!-- Secure, keyless local-processing form mockup -->
-        <form id="contact-form" novalidate>
+        <p style="text-align: center; margin-bottom: 2.5rem; font-size: 0.95rem; line-height: 1.8; color: var(--text-muted);">
+          以下のフォームに入力して送信いただくか、直接メール（<a href="mailto:closs.larp@gmail.com" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">closs.larp@gmail.com</a>）にてお問い合わせください。
+        </p>
+        <!-- Formspree: https://formspree.io でアカウント作成後、YOUR_FORM_ID を実際のIDに置き換える -->
+        <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+          <input type="hidden" name="_replyto" value="">
+          <input type="hidden" name="_subject" value="熟議不能社会 共同開発プロジェクト お問い合わせ">
           <div class="form-group">
             <label id="label-name" for="form-name">お名前 <span style="color: var(--color-secondary);">*</span></label>
             <input type="text" id="form-name" class="form-control" placeholder="山田 太郎" required aria-required="true">
@@ -78,7 +83,7 @@
       <h3>ご送信ありがとうございました</h3>
       <p style="font-size: 0.95rem; text-align: left; line-height: 1.8; color: var(--text-muted);">
         <span id="modal-user-name" style="font-weight: 600; color: var(--color-primary);"></span> 様、プロジェクトへの関心とメッセージをお寄せいただき、心より感謝いたします。<br><br>
-        ※これはモックアップフォームの動作デモです。このメッセージは外部のサーバー等には送信されていません。本番運用の際は、セキュリティを維持したままお問い合わせ受付サービス等と連結することが可能です。
+        内容を確認のうえ、担当者よりご連絡いたします。
       </p>
       <button class="btn btn-primary" id="modal-close" style="padding: 0.5rem 2rem;">閉じる</button>
     </div>

@@ -41,13 +41,13 @@
 
 | source_id | ファイル | 主に使える構造 |
 |---|---|---|
-| NICO-CONST-01 | `source_notes/kai_interview_structural_notes.md` | 平時の国会機能、7条解散権、53条臨時国会召集、13条からの安全保障、AI時代の情報権、発議時期より内容 |
-| NICO-CONST-02 | `source_notes/oishi_interview_structural_notes.md` | 制度論への不信、54条の復原力、生活者の憲法、身体性、AI・SNS・資本・国家・テックの複合構造、傍聴運動 |
-| NICO-CONST-03 | `source_notes/kamiya_interview_structural_notes.md` | 創憲、国防軍、感染症緊急事態への警戒、デジタル主権、メディア不信、合区解消と発議協力 |
-| NICO-CONST-04 | `source_notes/konishi_interview_structural_notes.md` | 54条緊急集会、任期延長・緊急政令反対、戦前の教訓、97条の人権史、9条・13条の論理解釈 |
-| NICO-CONST-05 | `source_notes/yamashita_interview_structural_notes.md` | 備えのフレーム、54条文言問題、緊急政令と事後承認、9条の明確化、合区解消、AI国際枠組み |
-| NICO-CONST-06 | `source_notes/tamaki_interview_structural_notes.md` | 国会機能維持型の緊急事態条項、緊急政令切り分け、9条の曖昧さ批判、19条形成の自由、護憲・改憲二項対立批判 |
-| NICO-CONST-07 | `source_notes/yamazoe_interview_structural_notes.md` | 憲法審査会そのものへの警戒、任期延長・緊急政令反対、9条と立憲主義、軍事AI規制、12条不断の努力 |
-| NICO-CONST-08 | `source_notes/furukawa_interview_structural_notes.md` | 技術実装視点、オンライン国会、緊急政令の切り分け、AI差別、巨大テック、アルゴリズム透明性 |
-| NICO-CONST-09 | `source_notes/nishida_interview_structural_notes.md` | 緊急時の行政監視、参議院緊急集会の自主開催権、解散後の身分復活、国民投票広告、13条からのAI・安全保障接続 |
-| NICO-CONST-10 | `source_notes/baba_interview_structural_notes.md` | 緊急政令と安全装置、憲法裁判所、教育無償化、道州制・副首都、9条2項削除、AIと情報上の平等、審査会中継 |
+| NICO-CONST-01 | `source_notes/CONST01_chudo_kaikaku_structural_notes.md` | 平時の国会機能、7条解散権、53条臨時国会召集、13条からの安全保障、AI時代の情報権、発議時期より内容 |
+| NICO-CONST-02 | `source_notes/CONST02_reiwa_structural_notes.md` | 制度論への不信、54条の復原力、生活者の憲法、身体性、AI・SNS・資本・国家・テックの複合構造、傍聴運動 |
+| NICO-CONST-03 | `source_notes/CONST03_sansei_structural_notes.md` | 創憲、国防軍、感染症緊急事態への警戒、デジタル主権、メディア不信、合区解消と発議協力 |
+| NICO-CONST-04 | `source_notes/CONST04_rikken_structural_notes.md` | 54条緊急集会、任期延長・緊急政令反対、戦前の教訓、97条の人権史、9条・13条の論理解釈 |
+| NICO-CONST-05 | `source_notes/CONST05_jimin_structural_notes.md` | 備えのフレーム、54条文言問題、緊急政令と事後承認、9条の明確化、合区解消、AI国際枠組み |
+| NICO-CONST-06 | `source_notes/CONST06_kokumin_structural_notes.md` | 国会機能維持型の緊急事態条項、緊急政令切り分け、9条の曖昧さ批判、19条形成の自由、護憲・改憲二項対立批判 |
+| NICO-CONST-07 | `source_notes/CONST07_kyosan_structural_notes.md` | 憲法審査会そのものへの警戒、任期延長・緊急政令反対、9条と立憲主義、軍事AI規制、12条不断の努力 |
+| NICO-CONST-08 | `source_notes/CONST08_team_mirai_structural_notes.md` | 技術実装視点、オンライン国会、緊急政令の切り分け、AI差別、巨大テック、アルゴリズム透明性 |
+| NICO-CONST-09 | `source_notes/CONST09_komei_structural_notes.md` | 緊急時の行政監視、参議院緊急集会の自主開催権、解散後の身分復活、国民投票広告、13条からのAI・安全保障接続 |
+| NICO-CONST-10 | `source_notes/CONST10_ishin_structural_notes.md` | 緊急政令と安全装置、憲法裁判所、教育無償化、道州制・副首都、9条2項削除、AIと情報上の平等、審査会中継 |
