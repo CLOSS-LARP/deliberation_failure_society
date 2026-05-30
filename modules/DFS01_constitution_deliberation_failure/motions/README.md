@@ -91,3 +91,23 @@ DFS01の配布物は、配布タイミングで3層ある。
     - [gm_companion.md](article_9/gm/gm_companion.md): GM進行コンパニオン（キャスティング・Evidence転用・二択化／象徴語への介入）
     - [event_scripts.md](article_9/gm/event_scripts.md): GMイベント文集（9条固有の本文。実在他国・事件は持ち込まない）
   - 現実接地の確認用（GM・設計者向け、当日プレイには持ち込まない）：`../../../00_research/article_9_official_status.md`（自衛隊明記の加憲案・2項維持/削除論・改正手続きの現状を出典付きで整理。実施前に一次情報で再確認する）
+- AIと思想良心の自由（Issue 2）— 脅かす主体が国家と私的プラットフォームにまたがる議案。`ai_thought_freedom/` フォルダに pl/gm 分離で5ファイル：
+  - PL（参加者）配布物 `ai_thought_freedom/pl/`:
+    - [pre_read.md](ai_thought_freedom/pl/pre_read.md): 事前配布の中立読み物（全参加者・必須）
+    - [issue_map.md](ai_thought_freedom/pl/issue_map.md): 当日卓上の論点分岐マップ（参加者・任意。規制か自由かに潰れないよう枝を細分）
+    - [role_injections.md](ai_thought_freedom/pl/role_injections.md): 態度インジェクション14枚（本体ロールカードに重ねる・本人のみ／AI版。19条の私人間効力・「自由＝情報の多さか操作されないことか」を織込み。実在企業・製品・SNSは出さない）
+    - [debrief_reference.md](ai_thought_freedom/pl/debrief_reference.md): デブリーフ参考資料（全参加者・プレイ後配布／現実との接続）
+  - GM配布物 `ai_thought_freedom/gm/`（**参加者に渡さない**）:
+    - [gm_companion.md](ai_thought_freedom/gm/gm_companion.md): GM進行コンパニオン（キャスティング・Evidence 11/12転用・二択化／技術論への争点ずらし／私人間効力への介入）
+    - [event_scripts.md](ai_thought_freedom/gm/event_scripts.md): GMイベント文集（AI固有の本文。実在企業・製品・SNS・事件は持ち込まない）
+  - 現実接地の確認用（GM・設計者向け、当日プレイには持ち込まない）：`../../../00_research/ai_thought_freedom_official_status.md`（19条の私人間効力・既存法/ソフトローの現状・「操作されない自由」の論点を出典付きで整理。実施前に一次情報で再確認する）
+- 参議院の合区解消・地方公共団体（Issue 7・追加モジュール）— 「都市 vs 地方」の地域対立への圧縮の引力が強い議案。`regional_representation/` フォルダに pl/gm 分離で5ファイル：
+  - PL（参加者）配布物 `regional_representation/pl/`:
+    - [pre_read.md](regional_representation/pl/pre_read.md): 事前配布の中立読み物（全参加者・必須）
+    - [issue_map.md](regional_representation/pl/issue_map.md): 当日卓上の論点分岐マップ（参加者・任意。合区解消か維持かに潰れないよう枝を細分）
+    - [role_injections.md](regional_representation/pl/role_injections.md): 態度インジェクション14枚（本体ロールカードに重ねる・本人のみ／合区版。43条「全国民の代表」vs地域代表・「代表＝一票の重さか声の届きやすさか」を織込み。実在の都道府県名/合区の組み合わせは出さない）
+    - [debrief_reference.md](regional_representation/pl/debrief_reference.md): デブリーフ参考資料（全参加者・プレイ後配布／現実との接続）
+  - GM配布物 `regional_representation/gm/`（**参加者に渡さない**）:
+    - [gm_companion.md](regional_representation/gm/gm_companion.md): GM進行コンパニオン（キャスティング・Evidence転用・二択化／地域対立への圧縮／43条の混同への介入）
+    - [event_scripts.md](regional_representation/gm/event_scripts.md): GMイベント文集（合区固有の本文。実在の都道府県名・合区の組み合わせ・定数訴訟の固有名は持ち込まない）
+  - 現実接地の確認用（GM・設計者向け、当日プレイには持ち込まない）：`../../../00_research/regional_representation_official_status.md`（合区導入の経緯・47条/92条改正案・投票価値の平等との整合・改正手続きの現状を出典付きで整理。実施前に一次情報で再確認する）
