@@ -35,13 +35,22 @@ DFSxx_theme_name/
   debriefing_sheet.md
   print_checklist.md
   testplay_guide.md
-  variants/
-    DFSxx_public_library_120.md
-    DFSxx_lite_140.md
-    DFSxx_policy_staff_180.md
-    DFSxx_standard_240.md
-    DFSxx_full_300.md
+  variants/                       ← 時間軸の版（実施時間で分ける）
+    DFSxx_public_library_120.md   （DFSxx-Public）
+    DFSxx_standard_140.md         （DFSxx-Standard・最小完全版）
+    DFSxx_policy_staff_180.md     （DFSxx-Staff）
+    DFSxx_multi_240.md            （DFSxx-Multi・本番標準）
+    DFSxx_full_300.md             （DFSxx-Full）
+  motions/                        ← 議案軸の版（議案ごとに分ける・任意）
+    README.md                     （議案版の索引・命名規約・単一情報源の規律）
+    <motion_name>/
+      pl/                         （参加者配布物）
+        pre_read.md  issue_map.md  role_injections.md  debrief_reference.md
+      gm/                         （GMのみ・参加者に渡さない）
+        gm_companion.md  event_scripts.md
 ```
+
+> 版名は Public 120 / Standard 140 / Staff 180 / Multi 240 / Full 300 を正典とする（DFS01 準拠）。`variants/` は時間軸、`motions/` は議案軸の分割で、両者は直交する。議案ごとの研究層 `00_research/<motion>_official_status.md` はモジュール外（リポジトリ直下 `00_research/`）に置く。
 
 ## 作成原則
 

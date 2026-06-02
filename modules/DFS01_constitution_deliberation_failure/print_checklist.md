@@ -25,7 +25,21 @@
 - [ ] `motions/<議案>/pl/debrief_reference.md` — **振り返り時**に全参加者へ（例：`motions/emergency_clause/pl/debrief_reference.md`）。プレイ後に配り、体験を現実の議論に重ねる。当日プレイ中には配らない。
 - [ ] `motions/<議案>/gm/gm_companion.md` — **GMのみ**（例：`motions/emergency_clause/gm/gm_companion.md`）。**参加者に渡さない**。キャスティング・Evidence投入順・介入の編成メモ。
 - [ ] `motions/<議案>/gm/event_scripts.md` — **GMのみ**（例：`motions/emergency_clause/gm/event_scripts.md`）。**参加者に渡さない**。当日そのまま読み上げる／卓上に出すイベント本文（SNS炎上・見出し・速報・偽情報・AI要約・有権者疲労）。
-- 用意済みの議案パック（`<議案>` に入る実フォルダ）：`emergency_clause/`（Issue 1）、`article_9/`（Issue 6・追加モジュール）。いずれも `pl/` 4ファイル（pre_read・issue_map・role_injections・debrief_reference）＋`gm/` 2ファイル。**`article_9/` は安全保障に触れるため、実在の他国名・実在の事件・実在の部隊や作戦・実在の紛争を当日プレイにも振り返りにも持ち込まない**（抽象的な「安全保障環境の変化」として扱う。`motions/article_9/pl/pre_read.md` 参照）。
+- 用意済みの議案パックは**全11件**（各 `<議案>/` フォルダ＝`pl/` 4ファイル〔pre_read・issue_map・role_injections・debrief_reference〕＋`gm/` 2ファイル〔gm_companion・event_scripts〕）。**各議案の使い方・固有禁則の正典は `motions/README.md`。**
+
+  | Issue | 議案フォルダ | 実施前に特に注意する固有の安全事項 |
+  |---|---|---|
+  | 1 | `emergency_clause/` | — |
+  | 2 | `ai_thought_freedom/` | 実在の企業・製品・SNS・事件を出さない |
+  | 6 | `article_9/` | **安全保障に触れる。実在の他国名・事件・部隊や作戦・紛争を当日プレイにも振り返りにも持ち込まない**（抽象的な「安全保障環境の変化」として扱う） |
+  | 7 | `regional_representation/` | 実在の都道府県名・合区の組み合わせ・定数訴訟の固有名を出さない |
+  | 8 | `education/` | 実在の学校名・無償化/支援制度・判例の固有名を出さない |
+  | 9 | `environmental_rights/` | 実在の公害事件・環境訴訟の固有名・特定の地名/企業を出さない |
+  | 10 | `family_marriage/` | **最高感度議案。`gm/gm_companion.md` §6「尊厳の一線とフリーズ運用」を必ず事前に読み、SNS系ロールを入れる卓はフリーズ台本を手元に置く。特定の人々の存在・尊厳を賛否の対象にしない。実在の当事者・訴訟・団体・自治体パートナーシップ制度の固有名を出さない** |
+  | 11 | `amendment_initiation/` | 個別改正項目の中身への賛否を持ち込ませない・実在国の改正回数比較を弾にしない |
+  | 12 | `referendum_law/` | 個別改正項目の賛否を持ち込ませない・実在の放送局/新聞/SNS/プラットフォーム/広告会社/投票事例を出さない |
+  | 13 | `councillors_age_quota/` | 実在の選挙結果・年代別投票率・実在国のクォータ制度・定数訴訟の固有名を出さない |
+  | 14 | `governance_structure/` | 実在の内閣・首相・政党・解散の通称・召集遅延事例を出さない |
 - 性質と作り方の正典：`motions/README.md`（1議案あたりのファイル構成・pl/gm分離を参照）。`pl/` は参加者配布物、`gm/` は参加者に渡さない。事前配布の `pl/pre_read.md` は当日配布のevidence_packetと目的が真逆（中立 vs 偏り）なので混同しない。`gm/` 各ファイルと `pl/debrief_reference.md` の現実情報は流動的なので、実施前に一次情報で再確認する。
 
 ## バージョン別の印刷物一覧

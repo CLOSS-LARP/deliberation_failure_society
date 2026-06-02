@@ -50,27 +50,25 @@
 
 ## 議案版（事前配布物）
 
-議案を1つに絞って実施する場合の、その議案専用の配布物。`variants/` が時間軸の版を分けるのに対し、`motions/` は議案軸を分ける。各議案は1フォルダにまとめ、`pl/`（参加者配布物）と `gm/`（GMのみ・参加者に渡さない）に分ける。
+議案を1つに絞って実施する場合の、その議案専用の配布物。`variants/` が時間軸の版を分けるのに対し、`motions/` は議案軸を分ける。各議案は1フォルダにまとめ、`pl/`（参加者配布物）と `gm/`（GMのみ・参加者に渡さない）に分け、**1議案あたり6ファイル（pl 4＋gm 2）＋研究層 `../../00_research/<議案>_official_status.md`** で構成する。
 
-- [motions/README.md](motions/README.md): 議案版の使い方・命名規約・1議案あたりのファイル構成（pl/gm分離）・単一情報源の規律
-- 緊急事態条項（Issue 1）の議案パック（`motions/emergency_clause/`・pl/gm分離で6ファイル）:
-  - PL配布物 `pl/`:
-    - [motions/emergency_clause/pl/pre_read.md](motions/emergency_clause/pl/pre_read.md): 事前配布の中立読み物（全参加者・必須）
-    - [motions/emergency_clause/pl/issue_map.md](motions/emergency_clause/pl/issue_map.md): 当日卓上の論点分岐マップ（参加者・任意）
-    - [motions/emergency_clause/pl/role_injections.md](motions/emergency_clause/pl/role_injections.md): 態度インジェクション14枚（本体ロールカードに重ねる・本人のみ／緊急事態条項版の恐れ・主張・本音・達成状態）
-    - [motions/emergency_clause/pl/debrief_reference.md](motions/emergency_clause/pl/debrief_reference.md): デブリーフ参考資料（全参加者・プレイ後／現実との接続）
-  - GM配布物 `gm/`（参加者に渡さない）:
-    - [motions/emergency_clause/gm/gm_companion.md](motions/emergency_clause/gm/gm_companion.md): GM進行コンパニオン（キャスティング・投入順・介入）
-    - [motions/emergency_clause/gm/event_scripts.md](motions/emergency_clause/gm/event_scripts.md): GMイベント文集（SNS炎上・見出し・速報などの本文）
-- 憲法9条（Issue 6・追加モジュール）の議案パック（`motions/article_9/`・pl/gm分離で6ファイル。二択化の引力が最も強い）:
-  - PL配布物 `pl/`:
-    - [motions/article_9/pl/pre_read.md](motions/article_9/pl/pre_read.md): 事前配布の中立読み物（全参加者・必須）
-    - [motions/article_9/pl/issue_map.md](motions/article_9/pl/issue_map.md): 当日卓上の論点分岐マップ（参加者・任意・枝を細分）
-    - [motions/article_9/pl/role_injections.md](motions/article_9/pl/role_injections.md): 態度インジェクション14枚（本体ロールカードに重ねる・本人のみ／9条版・13条/加憲/専守防衛を織込み・実在他国は出さない）
-    - [motions/article_9/pl/debrief_reference.md](motions/article_9/pl/debrief_reference.md): デブリーフ参考資料（全参加者・プレイ後／現実との接続）
-  - GM配布物 `gm/`（参加者に渡さない）:
-    - [motions/article_9/gm/gm_companion.md](motions/article_9/gm/gm_companion.md): GM進行コンパニオン（キャスティング・Evidence転用・二択化／象徴語介入）
-    - [motions/article_9/gm/event_scripts.md](motions/article_9/gm/event_scripts.md): GMイベント文集（9条固有の本文・実在他国/事件は持ち込まない）
+**各議案の使い方・ファイルリンク・固有禁則・単一情報源の規律は [motions/README.md](motions/README.md) を権威ソースとする。** 以下は実装済み全11議案の一覧（番号 = Issue番号。作成順とは一致しない）。
+
+| Issue | 議案フォルダ | 議案名 |
+|---|---|---|
+| 1 | [`motions/emergency_clause/`](motions/emergency_clause/) | 緊急事態条項 |
+| 2 | [`motions/ai_thought_freedom/`](motions/ai_thought_freedom/) | AIと思想・良心の自由 |
+| 6 | [`motions/article_9/`](motions/article_9/) | 憲法9条（二択化の引力が最も強い） |
+| 7 | [`motions/regional_representation/`](motions/regional_representation/) | 参議院の合区解消・地方公共団体 |
+| 8 | [`motions/education/`](motions/education/) | 教育充実 |
+| 9 | [`motions/environmental_rights/`](motions/environmental_rights/) | 環境権・新しい人権 |
+| 10 | [`motions/family_marriage/`](motions/family_marriage/) | 家族と婚姻（24条・最高感度議案） |
+| 11 | [`motions/amendment_initiation/`](motions/amendment_initiation/) | 発議の緩和（96条） |
+| 12 | [`motions/referendum_law/`](motions/referendum_law/) | 国民投票法 |
+| 13 | [`motions/councillors_age_quota/`](motions/councillors_age_quota/) | 参院議員の年代別枠 |
+| 14 | [`motions/governance_structure/`](motions/governance_structure/) | 統治機構（解散権・臨時国会召集） |
+
+各議案フォルダの中身（共通）: `pl/pre_read.md`（事前配布の中立読み物・必須）／`pl/issue_map.md`（論点分岐マップ）／`pl/role_injections.md`（態度インジェクション14枚）／`pl/debrief_reference.md`（デブリーフ参考）／`gm/gm_companion.md`（GM進行コンパニオン）／`gm/event_scripts.md`（GMイベント文集）。
 
 ## 実施バリアント
 

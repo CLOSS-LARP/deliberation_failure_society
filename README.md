@@ -14,7 +14,9 @@ parent project: `Constitution_Deliberation_LARP`
 
 中心体験は「複雑さが保持される瞬間と、二択化される瞬間の両方を観察すること」である。参加者は、どの複雑さを保持できたか、どこで二択化したか、二択化で何が見えやすくなり何が見えなくなったか、どの立場の恐れを見落としたかを持ち帰る。複雑さを経由した合意も積極的な成果として扱う。
 
-## ディレクトリ構成（3層）
+## ディレクトリ構成
+
+核は3層（設計思想層・概念アーカイブ層・実施運用層）。これに調査研究層・印刷出力層・記録層が付随し、テーマ非依存化に向けた将来用スキャフォルド（現在 README のみ）と外部発信用モックアップが加わる。**実施時に参照すべき唯一の権威は実施・運用層（modules/）である。**
 
 ```text
 10_deliberation_failure_society/
@@ -49,23 +51,38 @@ parent project: `Constitution_Deliberation_LARP`
 │       ├── time_design_framework.md
 │       ├── participant_agency_design.md
 │       ├── debriefing_sheet.md
-│       └── variants/
-│           ├── DFS01_public_library_120.md  （DFS01-Public）
-│           ├── DFS01_standard_140.md        （DFS01-Standard）
-│           ├── DFS01_policy_staff_180.md    （DFS01-Staff）
-│           ├── DFS01_multi_240.md           （DFS01-Multi）
-│           └── DFS01_full_300.md            （DFS01-Full）
+│       ├── variants/             ← 時間軸の版
+│       │   ├── DFS01_public_library_120.md  （DFS01-Public）
+│       │   ├── DFS01_standard_140.md        （DFS01-Standard）
+│       │   ├── DFS01_policy_staff_180.md    （DFS01-Staff）
+│       │   ├── DFS01_multi_240.md           （DFS01-Multi）
+│       │   └── DFS01_full_300.md            （DFS01-Full）
+│       └── motions/              ← 議案軸の版（全11議案・各 pl/gm 分離）
+│           ├── README.md         ← 議案版の索引（権威ソース）
+│           └── <議案名>/pl・gm   （emergency_clause / article_9 / … / governance_structure）
 │
 ├── 【印刷出力層】
 │   └── printables/
 │       ├── README.md
 │       └── （印刷用Markdown資料）
 │
-└── 【記録層】
-    └── testplay/
-        ├── TESTPLAY_PROTOCOL.md   ← modules/testplay_guide.mdへのリダイレクト
-        ├── TESTPLAY_REPORT_TEMPLATE.md
-        └── （テストプレイ・シミュレーション記録）
+├── 【記録層】
+│   └── testplay/
+│       ├── TESTPLAY_PROTOCOL.md   ← modules/testplay_guide.mdへのリダイレクト
+│       ├── TESTPLAY_REPORT_TEMPLATE.md
+│       └── （テストプレイ・シミュレーション記録）
+│
+├── 【調査・研究層】
+│   └── 00_research/              ← 議案ごとの official_status.md＋構造メモ（GM・設計者向け・卓に持ち込まない）
+│       └── source_notes/         ← 実在政党の構造メモ（リサーチ専用・実名を含む）
+│
+├── 【将来用スキャフォルド】（現在は README のみ・テーマ非依存化に向けた足場）
+│   ├── core/                    ← 熟議不能の一般構造（テーマ非依存層・未充填）
+│   ├── themes/constitution/     ← 憲法テーマ固有層（未充填）
+│   └── assets/                  ← 画像・カードデザイン等（未作成）
+│
+└── 【外部発信用】
+    └── web_mockup/              ← 紹介用Webサイトのモックアップ（HTML/CSS/JS・実施物ではない）
 ```
 
 ## 版名一覧
@@ -80,8 +97,8 @@ parent project: `Constitution_Deliberation_LARP`
 
 ## 現在のステータス
 
-- テストプレイ: AIシミュレーション2回実施済み（`testplay/` を参照）
-- 実装完了: 全ファイル構成・体験設計・フェーズ設計・バリアント5版
+- テストプレイ: AIシミュレーション多数実施済み（条件別シミュレーション＋実行プロセスレポート。`testplay/` を参照）
+- 実装完了: 全ファイル構成・体験設計・フェーズ設計・時間軸バリアント5版（variants/）・議案軸の議案パック全11件（motions/・各 pl/gm 分離）
 - 次工程: 実際の参加者によるテストプレイ → one_page_pitch.md / slide_outline.md → PDF印刷レイアウト
 
 ## 完成ロードマップ
