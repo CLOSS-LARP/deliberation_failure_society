@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Update browser/mobile header title
         const cleanTitle = item.textContent.trim();
         if (mobileTitle) mobileTitle.textContent = cleanTitle;
-        document.title = `${cleanTitle} - 設計ドキュメント - 熟議不能社会`;
+        document.title = `${cleanTitle} - 資料と設計ファイル - 熟議不能社会`;
       } else {
         item.classList.remove('active');
       }

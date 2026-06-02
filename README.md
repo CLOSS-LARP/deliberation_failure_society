@@ -81,6 +81,9 @@ parent project: `Constitution_Deliberation_LARP`
 │   ├── themes/constitution/     ← 憲法テーマ固有層（未充填）
 │   └── assets/                  ← 画像・カードデザイン等（未作成）
 │
+├── 【共同開発・外部共有】
+│   └── collaboration/           ← 研究者・教育関係者など相手先別の共有資料
+│
 └── 【外部発信用】
     └── web_mockup/              ← 紹介用Webサイトのモックアップ（HTML/CSS/JS・実施物ではない）
 ```
